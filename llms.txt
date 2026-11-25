@@ -1,0 +1,19 @@
+# legaltech-page-change-alerts
+
+> A typed Python watcher for legal-tech page changes and matter follow-up alerts.
+
+## What this repository proves
+
+User outcome: A focused typed workflow for deciding when a legal page change needs human follow-up.
+Use case: legal page change alert
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc`
+
+Infrai capabilities used: web.scrape, email.send
+Runnable entry points: see README.md
+Verification sources: `tests/test_watch_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt

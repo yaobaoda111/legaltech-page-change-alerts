@@ -1,0 +1,1 @@
+"""Legal page monitoring example."""
